@@ -90,13 +90,6 @@
 - make a simple analytic circuit solver, start with resistance, capacitance, and inductor
 - Useful for simple homework assignments
 
-## LLM trained on kiwi farms
-
-- **Stack:** Python
-
-- I saw a video a long time ago about someone training an LLM on 4Chan text
-- I'm curious on how one trained on Kiwi farms would behave lol
-
 ## Melee Giga Bowser Based Browser
 
 - **Stack:** Dolphin, C, C++, ASM
@@ -104,8 +97,6 @@
 - Giga Bowser has some special effects for its effect and behaviors and invincibility
 - Implement these changes to browser, but don't alter damage
 - https://www.ssbwiki.com/Giga_Bowser_(SSBM)
-
-## Scarab infra, get working on mac, windows easily
 
 ## FightCade Bots
 
@@ -238,3 +229,9 @@ Librarian faction, possess enchantment styled gameplay with https://minecraft.fa
 - Hand cams along with recorded Slippi inputs, to take a deeper look at the stress and damage from using the gamecube controller
 - Gent and watch, top hat and monocle
 - Burger King crown skins like the halo skins
+
+## fastfetch support for additional devices
+
+- successor to neofetch
+- add detection of different accelerators like TPU/NPU(ex: Google Cloud TPU) and FPGAs(ex: Alveo U250)
+- maybe as a fork? or directly

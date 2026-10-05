@@ -1,19 +1,6 @@
 
 # EASY
 
-## Spice extension in Zed IDE
-
-- **Stack:** Spice, Rust, JavaScript, Tree-sitter
-
-- Zed is a newer IDE; therefore, it doesn't have as large or as developed a list of extensions
-- Add Spice support, including all these types
-  - Circuit Netlists: .cir, .sp, .spi (Standard text files listing components).
-  - LTspice: .asc (Schematic), .asy (Symbol), .raw (Simulation Data).
-  - Models/Libraries: .mod, .lib, .mdl.
-  - NASA SPICE Kernels: .bsp (Binary SPK), .tpc (Text PCK), .tls (Leapseconds).
-- Create tree-sitter-spice
-- Create a language server
-
 ## SDC extension in Zed IDE
 
 - **Stack:** SDC, Rust, JavaScript, Tree-sitter
@@ -29,13 +16,7 @@
 
 - Zed is a newer IDE; therefore, it doesn't have as large or as developed a list of extensions
 - Bazel doesn't have support; add it
-
-## Perl extension for Zed IDE
-
-- **Stack:** Perl, Rust, JavaScript, Treesitter
-
-- Zed is a newer IDE; therefore, it doesn't have as large or as developed a list of extensions
-- Perl doesn't have support; add it
+- https://github.com/bazel-contrib/vscode-bazel
 
 ## CUDA extension for Zed IDE
 
@@ -43,28 +24,17 @@
 
 - Zed is a newer IDE; therefore, it doesn't have as large or as developed a list of extensions
 - CUDA doesn't have support; add it
-
-## JSFuck extension for Zed IDE
-
-- **Stack:** CUDA, Rust, JavaScript, Treesitter
-
-- Zed is a newer IDE; therefore, it doesn't have as large or as developed a list of extensions
-- JSFuck doesn't have support; add it
-
-## Brainfuck extension for Zed IDE
-
-- **Stack:** CUDA, Rust, JavaScript, Treesitter
-
-- Zed is a newer IDE; therefore, it doesn't have as large or as developed a list of extensions
-- Brainfuck doesn't have support; add it
+- https://marketplace.visualstudio.com/items?itemName=NVIDIA.nsight-vscode-edition
+- https://github.com/NVIDIA/nsight-vscode-edition
 
 ## Language Extensions
 
-- **Stack:** Rust, JavaScript
+- **Stack:** Rust, JavaScript, C
 
 - Build an extension for a language that is missing from VS Code, NeoVim, and Zed
 - https://en.wikipedia.org/wiki/List_of_programming_languages
 - https://en.wikipedia.org/wiki/Hardware_description_language
+- https://esolangs.org/wiki/Language_list
 
 ## Terraria Mod Wiki Entries for tConfig mods
 
@@ -147,6 +117,7 @@
 - do this for unblock me game?
 - maybe do this for 15 puzzle?
 - representing puzzles and their states, with N Dimensional state space
+- Unblock Me
 
 ## Frame Data Website like FightCore
 
@@ -169,6 +140,3 @@
 - do this mathematically for each version of terraria
 - this for terraria and make sky block worlds for each version like this
 
-## Terraria Lava WOF arena
-
-- remove all block in underworld except starting island so its all lava and can be traveled with lava shark, fight wof that way
