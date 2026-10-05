@@ -235,3 +235,6 @@ Librarian faction, possess enchantment styled gameplay with https://minecraft.fa
   - https://www.dustloop.com/w/Main_Page
 - would be nice to have a single concentrated one, maybe update supercombo.gg
 - add discord bot for this
+- Hand cams along with recorded Slippi inputs, to take a deeper look at the stress and damage from using the gamecube controller
+- Gent and watch, top hat and monocle
+- Burger King crown skins like the halo skins
