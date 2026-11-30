@@ -229,6 +229,11 @@
 
 - Changes fellow knight characters in the background to use random skins downloaded from workshop
 
+## Lemmings SNES Mouse RomHack
+
+- Lemmings The Tribes on SNES allows the usage of the SNES mouse
+- Create a patch that makes the first Lemmings SNES game support the SNES mouse
+
 ## Recompilations to do
 
 - Channel F
@@ -340,3 +345,4 @@
 - Analogue Duo
 - Nintendo Switch 2
 - Analogue 3D
+
